@@ -59,6 +59,9 @@ Systems thinking is the through-line: she maps how applications, data, processes
 ## New projects
 
 - [Live Brew](https://evemcgivern.github.io/pour-over/): A free pour-over coffee ratio calculator. Static, works offline, no accounts, no analytics.
+- [brain-fog-horn](https://evemcgivern.github.io/agent-skills/brain-fog-horn/): A memory aid for people who lose their place while AI sessions run. Command line only. Not medical advice. Command-line plugin, MIT license.
+  - [agent-skills](https://evemcgivern.github.io/agent-skills/): the collection it is part of
+  - [Source code](https://github.com/evemcgivern/agent-skills): MIT-licensed repository
 - [RoleReady Resume Tailor](https://evemcgivern.github.io/role-ready-resume-tailor/): Tailor resumes to complete job descriptions using verified source facts. RoleReady asks clarifying questions, explains edits with source evidence, and flags gaps rather than inventing qualifications. It does not promise ATS scores, interviews, or job outcomes; export and page-count checks depend on available ChatGPT tools.
   - [Support](https://evemcgivern.github.io/role-ready-resume-tailor/support/)
   - [Privacy notice](https://evemcgivern.github.io/role-ready-resume-tailor/privacy/)

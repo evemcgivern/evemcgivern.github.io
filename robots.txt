@@ -6,3 +6,4 @@ Sitemap: https://evemcgivern.github.io/app-governance-kit/sitemap.xml
 Sitemap: https://evemcgivern.github.io/software-lifecycle/sitemap.xml
 Sitemap: https://evemcgivern.github.io/pour-over/sitemap.xml
 Sitemap: https://evemcgivern.github.io/food-price-story/sitemap.xml
+Sitemap: https://evemcgivern.github.io/agent-skills/sitemap.xml
